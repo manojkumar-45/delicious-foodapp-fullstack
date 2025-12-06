@@ -1,0 +1,89 @@
+.success-page {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f7f7f7;
+  padding: 20px;
+}
+
+.success-card {
+  background: #fff;
+  padding: 40px;
+  max-width: 450px;
+  width: 100%;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.checkmark {
+  height: 80px;
+  width: 80px;
+  background: #4caf50;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px auto;
+  font-size: 45px;
+  font-weight: bold;
+}
+
+.success-card h1 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.success-card p {
+  color: #555;
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+
+.home-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: tomato;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.home-btn:hover {
+  background: #e64524;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 500px) {
+  .success-card {
+    padding: 25px;
+  }
+
+  .success-card h1 {
+    font-size: 22px;
+  }
+
+  .checkmark {
+    height: 65px;
+    width: 65px;
+    font-size: 35px;
+  }
+}

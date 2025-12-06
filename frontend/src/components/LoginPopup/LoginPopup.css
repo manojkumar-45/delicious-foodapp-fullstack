@@ -1,0 +1,136 @@
+.login-popup-container {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 380px;
+  max-width: 90%;
+  background: #fff; 
+  border-radius: 14px;
+  padding: 30px 25px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  animation: popupFade 0.3s ease-in-out;
+  z-index: 1000;
+}
+
+@keyframes popupFade {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -60%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+.login-popup-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.login-popup-title h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #222;
+}
+
+.login-popup-title img {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.login-popup-title img:hover {
+  transform: scale(1.1);
+}
+
+.login-popup-input {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.login-popup-input input {
+  padding: 12px 14px;
+  border: none;
+  border-bottom: 2px solid #ddd; 
+  outline: none;
+  font-size: 14px;
+  background: transparent;
+  transition: border-color 0.2s ease;
+}
+
+.login-popup-input input:focus {
+  border-color: tomato;
+}
+
+.login-popup-container button {
+  width: 100%;
+  padding: 12px 14px;
+  background: tomato;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.login-popup-container button:hover {
+  background: tomato;
+  transform: translateY(-2px);
+}
+
+.login-popup-condition {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 15px 0;
+  font-size: 13px;
+  color: #444;
+}
+
+.login-popup-condition .checkit{
+    margin-top: 11px;
+}
+
+.login-popup-condition input {
+  margin: 0;
+  accent-color: #6c63ff;
+}
+
+.login-popup-container p {
+  font-size: 14px;
+  text-align: center;
+  color: #555;
+  margin-top: 10px;
+}
+
+.login-popup-container span {
+  color: tomato;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.login-popup-container span:hover {
+  color: black;
+}
+
+@media (max-width: 480px) {
+  .login-popup-container {
+    width: 95%;
+    padding: 22px 18px;
+  }
+
+  .login-popup-title h2 {
+    font-size: 1.4rem;
+  }
+}

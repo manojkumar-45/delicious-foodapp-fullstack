@@ -1,0 +1,145 @@
+.place-order {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.place-order-left {
+  flex: 2;
+  max-width: 450px; 
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.place-order-left h2 {
+  margin-bottom: 20px;
+}
+
+.delivery-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.delivery-form input {
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.form-row input {
+  flex: 1;
+}
+
+.place-order-right {
+  flex: 1;
+  max-width: 350px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  height: fit-content;
+}
+
+.place-order-right h2 {
+  margin-bottom: 20px;
+}
+
+.summary-items {
+  margin-bottom: 15px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+}
+
+.summary-row.total {
+  border-top: 2px solid #ddd;
+  padding-top: 12px;
+  font-size: 18px;
+}
+
+.payment-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  background: tomato;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.payment-btn:hover {
+  background: tomato;
+}
+
+
+@media (max-width: 992px) {
+  .place-order {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .place-order-left,
+  .place-order-right {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .place-order {
+    padding: 20px;
+  }
+
+  .delivery-form input {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .payment-btn {
+    font-size: 15px;
+    padding: 12px;
+  }
+}
+
+.payment-select {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.payment-select:focus {
+  border-color: #ff7b00;
+  box-shadow: 0 0 3px rgba(255, 123, 0, 0.5);
+}
+
+.option-tabs select{
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
